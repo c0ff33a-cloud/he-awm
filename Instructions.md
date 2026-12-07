@@ -76,21 +76,21 @@ The witness is disabled if any of these fail:
 ## Installation
 ```bash
 cd /path/to/your/hive-engine-node
-wget https://raw.githubusercontent.com/[YOUR-GITHUB]/[YOUR-REPO]/main/he-awm.sh
-chmod +x he-awm.sh
-nano he-awm.sh          # edit the Configuration section
-./he-awm.sh --test-email  # optional: check your email settings
+wget https://github.com/c0ff33a-cloud/he-awm/blob/Improved-he_awm.sh-late-2026/he_awm2026.sh
+chmod +x he-awm2026.sh
+nano he-awm2026.sh          # edit the Configuration section
+./he-awm2026.sh --test-email  # optional: check your email settings
 ```
 
 Run it under pm2 so it keeps running and restarts on reboot:
 ```bash
-pm2 start he-awm.sh --name he-awm --interpreter bash
+pm2 start he-awm2026.sh --name he-awm --interpreter bash
 pm2 save
 ```
 
 ## Configuration
 
-All settings are at the top of `he-awm.sh`.
+All settings are at the top of `he-awm2026.sh`.
 
 | Setting | Default | What it does |
 |---|---|---|
