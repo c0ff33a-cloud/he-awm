@@ -87,6 +87,13 @@ Run it under pm2 so it keeps running and restarts on reboot:
 pm2 start he_awm2026.sh --name he-awm --interpreter bash
 pm2 save
 ```
+Use this with caution - during testing it started ok and quickly decided the node was unknown and disabled the witness
+
+Run it under a screen
+```bash
+screen -S heawm
+./he_awm2026.sh 2>&1 | tee -a he_awm.log
+```
 
 ## Configuration
 
