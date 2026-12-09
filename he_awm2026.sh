@@ -27,7 +27,7 @@ PM2_NODE_NAME="engwit"
 # IPv6 addresses to ping (leave the list empty to skip the check)
 IP6_LIST=("2a01:4f8:13b:275a::2" "2a01:4f9:3070:32e0::2" "2a01:4f9:3080:2f55::2")
 # Public Hive Engine RPC nodes (fork check + on-chain witness state)
-HE_RPC_NODES=("https://api2.hive-engine.com/rpc" "https://api.hive-engine.com/rpc" "https://he.c0ff33a.uk" "https://herpc.actifit.io" "https://herpc.dtools.dev")
+HE_RPC_NODES=("https://enginerpc.com" "https://herpc.kanibot.com" "https://he.c0ff33a.uk" "https://herpc.actifit.io" "https://herpc.dtools.dev")
 
 # --- Sync thresholds ---
 # Disable when blocks behind >= DISABLE_AT; enable when 0 <= blocks behind < DISABLE_AT
